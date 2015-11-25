@@ -5,7 +5,7 @@
     -한 라인에서 넘치면 그 아래로 대상이 내려가는 것을 normal flow라고 한다.
 
 
-**1. block과 inline의 개념차이
+**1. block과 inline의 개념차이**
 
 
     -블록엘리먼트는 높이값을 지정할 수 있다.(ex)div)
@@ -14,21 +14,21 @@
     -span은 너비를 갖는 텍스트를 넣으면 오른쪽으로 붙게 된다.
     
 
-**2. floating에 대한 이미지 이해
+**2. floating에 대한 이미지 이해**
 
 
       -span은 너비를 갖는 텍스트를 넣으면 오른쪽으로 붙게 된다.
       -div영역에서 foating으로 떼는 순간 그 공간이 딱 비게 된다.
 
 
-**3. clear : both
+**3. clear : both**
  
 
 
           -clear:both는 이 시점부터 ‘나는 전체에 floating되는 개념을 막겠다는 뜻이다.'
 
 
-**4. 예제에서 content 아래에 margin 10px을 주는 방법
+**4. 예제에서 content 아래에 margin 10px을 주는 방법**
  
 
           1) <div class=“clear”></div> 가짜 div를 만들어서 clear both를 해준다.
@@ -36,7 +36,7 @@
           3) 나의 마진은 누군가의 패딩이다. parents의 padding은 child의 margin이다.
 
 
-**5. CSS하다보면 생기는 문제
+**5. CSS하다보면 생기는 문제**
 (내가 알고 있는게 아닌 것처럼 동작하는 경우가 많다)
 
      1) position
